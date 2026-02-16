@@ -1,1 +1,1 @@
-<img width="2480" height="3508" alt="OnePager" src="https://github.com/user-attachments/assets/9afdecfb-c35f-44db-b55d-ed7bbe44cf37" />
+<img width="1200" height="1697" alt="OnePager" src="https://github.com/user-attachments/assets/60b24f04-d3f1-4d4c-a909-368ccbf06bd3" />
