@@ -20,7 +20,3 @@ De rotatie verandert de positie van de camera en zorgt ervoor dat elke locatie g
 Wanneer je op een locatie klikt, berekent de speler de beste route ernaartoe en beweegt zich automatisch. Sommige tegels hebben unieke gebeurtenissen: als je erop klikt, krijg je een speciale actie, zoals het plukken van bloemen, glijden of planten.
 </p>
 
-<h1 align="center">Experience FlowChart</h1>
-<p align="center">
-  <img src="https://github.com/zeppoo/Team-3-Proef-Examen/blob/Documentation/Documents/LevelFlowChart.png" width="700">
-</p>
