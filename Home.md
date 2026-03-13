@@ -8,3 +8,5 @@ Welcome to the Team-3-Proef-Examen wiki!
 [GitFlow](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/GitFlow)
 
 [Art Pipeline](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/Pipeline)
+
+[Notulen](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/Notulen)
