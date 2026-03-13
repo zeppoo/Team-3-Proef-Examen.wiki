@@ -10,3 +10,5 @@ Welcome to the Team-3-Proef-Examen wiki!
 [Art Pipeline](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/Pipeline)
 
 [Notulen](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/Notulen)
+
+[Pipeline](https://github.com/zeppoo/Team-3-Proef-Examen/wiki/Pipeline)
