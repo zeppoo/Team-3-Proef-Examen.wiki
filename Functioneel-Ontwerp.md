@@ -15,10 +15,13 @@ Elk seizoen heeft unieke effecten. Zo drogen de meren in de zomer op, regent het
 <p>
 De rotatie verandert de positie van de camera en zorgt ervoor dat elke locatie gekoppeld is aan een seizoen. Bij het wisselen van seizoenen worden de modellen aangepast aan het thema van dat seizoen.
 </p>
+<img width="1379" height="913" alt="Screenshot 2026-03-13 143014" src="https://github.com/user-attachments/assets/d4423f28-651f-427f-bee3-ea459d65d470" />
 
 <p>
 Wanneer je op een locatie klikt, berekent de speler de beste route ernaartoe en beweegt zich automatisch. Sommige tegels hebben unieke gebeurtenissen: als je erop klikt, krijg je een speciale actie, zoals het plukken van bloemen, glijden of planten.
 </p>
+
+
 
 <h1 align="center">Movement Visual Sheet</h1>
 <img width="2000" height="2000" alt="VisualSheet" src="https://github.com/user-attachments/assets/3bdee4c4-54ec-430a-8398-45f2549a993a" />
